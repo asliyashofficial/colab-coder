@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f17" />
+      <stop offset="50%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="22%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowRight" cx="78%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="420" rx="22" fill="url(#bg)" />
+  <rect width="1280" height="420" rx="22" fill="url(#grid)" />
+  <rect width="1280" height="420" rx="22" fill="url(#glowLeft)" />
+  <rect width="1280" height="420" rx="22" fill="url(#glowRight)" />
+
+  <!-- Subtle corner accents -->
+  <path d="M 48 76 L 48 48 L 76 48" fill="none" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M 1232 344 L 1232 372 L 1204 372" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Subtle border -->
+  <rect x="1" y="1" width="1278" height="418" rx="21" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5" />
+
+  <!-- Top pill badge -->
+  <rect x="490" y="68" width="300" height="34" rx="17" fill="#ffffff" fill-opacity="0.06" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1" />
+  <text x="640" y="90" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="1.6" fill="#fbbf24">
+    MADE BY ASLIYASH
+  </text>
+
+  <!-- Main Title -->
+  <text x="640" y="218" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="108" font-weight="800" letter-spacing="-3" fill="url(#titleGrad)">
+    colab-code
+  </text>
+
+  <!-- Subtitle -->
+  <text x="640" y="274" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="500" fill="#cbd5e1" letter-spacing="0.5">
+    Free Colab T4  &#8226;  Private Qwen3-Coder API  &#8226;  Zero Local Install
+  </text>
+
+  <!-- Bottom accent chips -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#94a3b8">
+    <rect x="330" y="318" width="180" height="34" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1" />
+    <text x="420" y="340" text-anchor="middle" fill="#7dd3fc">~195 MB Drive Cache</text>
+
+    <rect x="530" y="318" width="220" height="34" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1" />
+    <text x="640" y="340" text-anchor="middle" fill="#fcd34d">Unique Key Per User</text>
+
+    <rect x="770" y="318" width="180" height="34" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1" />
+    <text x="860" y="340" text-anchor="middle" fill="#86efac">youtube.com/@asliyash</text>
+  </g>
+</svg>
