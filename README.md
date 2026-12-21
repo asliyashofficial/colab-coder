@@ -8,7 +8,8 @@
 ### [▶ Subscribe on YouTube — youtube.com/@asliyash](https://youtube.com/@asliyash)
 
 [![Subscribe on YouTube](https://img.shields.io/badge/YouTube-Subscribe%20to%20%40asliyash-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@asliyash)
-[![Open In Colab](https://img.shields.io/badge/Open%20In-Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/asliyashofficial/colab-coder/blob/main/Qwen3-Coder-API.ipynb)
+[![Open In Colab (GitHub)](https://img.shields.io/badge/Open%20In-Colab%20(GitHub)-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/asliyashofficial/colab-coder/blob/main/Qwen3-Coder-API.ipynb)
+[![Open In Colab (Drive Mirror)](https://img.shields.io/badge/Colab%20Mirror-Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://colab.research.google.com/drive/1HigMrtbYtovtWvvRYT6hs20NbOqhQEXR?usp=sharing)
 [![GPU: Free T4](https://img.shields.io/badge/GPU-Free%20Tesla%20T4-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](#model-presets)
 [![License: MIT](https://img.shields.io/badge/License-MIT-38BDF8?style=for-the-badge)](LICENSE)
 
