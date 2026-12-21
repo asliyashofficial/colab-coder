@@ -1,0 +1,17 @@
+# Local secrets & configs
+config.json
+.env
+*.key
+
+# Model weights & binaries
+*.gguf
+*.tar.gz
+models/
+llama-bin/
+
+# Logs & caches
+*.log
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
