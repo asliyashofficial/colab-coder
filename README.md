@@ -8,7 +8,7 @@
 ### [▶ Subscribe on YouTube — youtube.com/@asliyash](https://youtube.com/@asliyash)
 
 [![Subscribe on YouTube](https://img.shields.io/badge/YouTube-Subscribe%20to%20%40asliyash-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@asliyash)
-[![Open In Colab (GitHub)](https://img.shields.io/badge/Open%20In-Colab%20(GitHub)-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/asliyashofficial/colab-coder/blob/main/Qwen3-Coder-API.ipynb)
+[![Open In Colab (GitHub)](https://img.shields.io/badge/Open%20In-Colab%20(GitHub)-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/asliyashofficial/colab-coder/blob/main/colab-coder.ipynb)
 [![Open In Colab (Drive Mirror)](https://img.shields.io/badge/Colab%20Mirror-Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://colab.research.google.com/drive/1HigMrtbYtovtWvvRYT6hs20NbOqhQEXR?usp=sharing)
 [![GPU: Free T4](https://img.shields.io/badge/GPU-Free%20Tesla%20T4-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](#model-presets)
 [![License: MIT](https://img.shields.io/badge/License-MIT-38BDF8?style=for-the-badge)](LICENSE)
@@ -24,7 +24,7 @@
 
 ## ✨ What is `colab-coder`?
 
-**`colab-coder`** is a single, clean, beginner-friendly Google Colab notebook (**`Qwen3-Coder-API.ipynb`**) that runs **Qwen3-Coder** on a **free Colab T4 GPU (15 GB VRAM)** and exposes it as a secure **OpenAI-compatible HTTPS API** (`/v1/chat/completions`, `/v1/models`).
+**`colab-coder`** is a single, clean, beginner-friendly Google Colab notebook (**`colab-coder.ipynb`**) that runs **Qwen3-Coder** on a **free Colab T4 GPU (15 GB VRAM)** and exposes it as a secure **OpenAI-compatible HTTPS API** (`/v1/chat/completions`, `/v1/models`).
 
 Plug it straight into **Cursor**, **Cline**, **Continue**, **Python (`openai` SDK)**, `curl`, or any OpenAI-compatible client — with **zero local setup**.
 
@@ -64,7 +64,7 @@ Switch between them anytime in **Step 3**.
 
 ## 🚀 Quick Start
 
-1. Click **Open In Colab** at the top (or open `Qwen3-Coder-API.ipynb` from this repo).
+1. Click **Open In Colab** at the top (or open `colab-coder.ipynb` from this repo).
 2. Click **`File` → `Save a copy in Drive`** so you have your own private copy.
 3. Select the free GPU: **`Runtime` → `Change runtime type` → `T4 GPU` → `Save`**.
 4. Run **Step 1** — verifies your `Tesla T4` GPU and free disk space.
