@@ -8,6 +8,7 @@
 ### [▶ Subscribe on YouTube — youtube.com/@asliyash](https://youtube.com/@asliyash)
 
 [![Subscribe on YouTube](https://img.shields.io/badge/YouTube-Subscribe%20to%20%40asliyash-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@asliyash)
+[![Open In Kaggle (Recommended)](https://img.shields.io/badge/Open%20In-Kaggle%20(2x%20T4%20Recommended)-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/code/asliyash/colab-coder)
 [![Open In Colab (GitHub)](https://img.shields.io/badge/Open%20In-Colab%20(GitHub)-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/asliyashofficial/colab-coder/blob/main/colab-coder.ipynb)
 [![Open In Colab (Drive Mirror)](https://img.shields.io/badge/Colab%20Mirror-Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://colab.research.google.com/drive/1HigMrtbYtovtWvvRYT6hs20NbOqhQEXR?usp=sharing)
 [![GPU: Free T4](https://img.shields.io/badge/GPU-Free%20Tesla%20T4-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](#model-presets)
