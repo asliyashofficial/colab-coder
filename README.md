@@ -143,6 +143,17 @@ curl https://YOUR-URL/v1/chat/completions \
 
 ---
 
+### Permanent Key & URL on **Kaggle** *(Important!)*
+Kaggle resets `/kaggle/working/` when a session stops. To keep your **exact same API key & permanent ngrok URL** forever on Kaggle:
+1. In your Kaggle notebook top menu, click **`Add-ons` → `Secrets`**.
+2. Add these 3 secrets and toggle each one **ON**:
+   - **`API_KEY`** → your chosen fixed secret key (e.g. `sk-coder-my-key`)
+   - **`NGROK_AUTHTOKEN`** → from [dashboard.ngrok.com/get-started/your-authtoken](https://dashboard.ngrok.com/get-started/your-authtoken)
+   - **`NGROK_DOMAIN`** → your free static domain from [dashboard.ngrok.com/domains](https://dashboard.ngrok.com/domains) *(only the domain, no `https://`)*
+3. Run **Step 2** — it **auto-reads Kaggle Secrets** every session!
+
+---
+
 ## 🌐 Optional: Permanent Base URL (Free ngrok Domain)
 
 <details>
