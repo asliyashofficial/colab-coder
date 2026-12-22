@@ -53,10 +53,10 @@ flowchart LR
 
 ## Model Presets
 
-| Preset ID | Model | Quant | Size | Context | Best for |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **`30b-q3ks`** *(default)* | `Qwen3-Coder-30B-A3B-Instruct` | `Q3_K_S` | ~13.3 GB | `8,192` | **Smarter brain** — 30B MoE (~3.3B active) with snappy T4 speed |
-| **`8b-q4km`** | `Qwen3-8B` | `Q4_K_M` | ~5.0 GB | `32,768` | **Larger memory** — fast dense model with huge context window |
+| Preset ID | Model | Quant | Size | Context | Speed | Better for |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **`30b-q3ks`** *(default)* | `Qwen3-Coder-30B-A3B-Instruct` | `Q3_K_S` | ~13.3 GB | `8,192` *(~500–650 lines)* | Fast | **Smartest coding & debugging** — 30B MoE (~3.3B active), best for single-file edits, complex logic & reasoning |
+| **`8b-q4km`** | `Qwen3-8B` | `Q4_K_M` | ~5.0 GB | `32,768` *(~2,000+ lines)* | Very fast | **Big files & long chats** — dense 8B with huge context window and extra VRAM headroom |
 
 Switch between them anytime in **Step 3**.
 
