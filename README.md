@@ -51,13 +51,27 @@ flowchart LR
 
 ---
 
+## ⭐ Recommended Platform: **Kaggle Free (2× T4 = 30 GB VRAM)**
+
+> **Tip:** Run **`colab-coder.ipynb`** on **Kaggle (`GPU T4 x2`)** for the best experience! You get **2× more VRAM (30 GB vs 15 GB)** and **30 GB RAM** free — enough to run the default **`Qwen4-35B-A3B-Uncensored`** model smoothly with **16K context**!
+
+| Platform | Free GPU | Free RAM | Best Model |
+| :--- | :--- | :--- | :--- |
+| **Kaggle (Recommended)** | **2× T4 (30 GB VRAM)** | 30 GB | **`qwen4-35b-uncensored`** *(default!)* — plus every other preset |
+| **Google Colab** | 1× T4 (15 GB VRAM) | 12 GB | Switch Step 3 to **`30b-q3ks`**, **`deepseek-14b`**, or **`8b-q4km`** |
+
+The notebook **auto-detects Kaggle vs Colab** — automatically enabling multi-GPU `--split-mode layer` on Kaggle 2× T4!
+
+---
+
 ## Model Presets
 
-| Preset ID | Model | Quant | Size | Context | Speed | Better for |
+| Preset ID | Model | Quant | Size | Context | Recommended GPU | Better for |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **`30b-q3ks`** *(default)* | `Qwen3-Coder-30B-A3B-Instruct` | `Q3_K_S` | ~13.3 GB | `8,192` *(~500–650 lines)* | Fast | **Smartest coding & debugging** — 30B MoE (~3.3B active), best for single-file edits, complex logic & reasoning |
-| **`deepseek-14b`** | `DeepSeek-R1-Distill-Qwen-14B` | `Q4_K_M` | ~9.0 GB | `16,384` *(~1,000+ lines)* | Medium-Fast | **Deep step-by-step reasoning** — `<think>` mode for math, algorithms, planning & hard logic |
-| **`8b-q4km`** | `Qwen3-8B` | `Q4_K_M` | ~5.0 GB | `32,768` *(~2,000+ lines)* | Very fast | **Big files & long chats** — dense 8B with huge context window and extra VRAM headroom |
+| **`qwen4-35b-uncensored`** *(default)* | `AtomicChat/Qwen4-35B-A3B-Uncensored` | `AD-IQ2_XS` *(2 shards)* | ~24.2 GB | `16,384` | **Kaggle 2× T4 (30 GB)** | **Uncensored 35B MoE** (~3B active) — fast, refusal-removed general & coding |
+| **`30b-q3ks`** | `Qwen3-Coder-30B-A3B-Instruct` | `Q3_K_S` | ~13.3 GB | `8,192` *(~500–650 lines)* | Colab 1× T4 / Kaggle | **Smartest coding & debugging** — 30B MoE (~3.3B active), best for single-file edits & complex logic |
+| **`deepseek-14b`** | `DeepSeek-R1-Distill-Qwen-14B` | `Q4_K_M` | ~9.0 GB | `16,384` *(~1,000+ lines)* | Colab 1× T4 / Kaggle | **Deep step-by-step reasoning** — `<think>` mode for math, algorithms, planning & hard logic |
+| **`8b-q4km`** | `Qwen3-8B` | `Q4_K_M` | ~5.0 GB | `32,768` *(~2,000+ lines)* | Colab 1× T4 / Kaggle | **Big files & long chats** — dense 8B with huge context window and extra VRAM headroom |
 
 Switch between them anytime in **Step 3**.
 
