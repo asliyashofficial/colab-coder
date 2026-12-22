@@ -69,7 +69,7 @@ The notebook **auto-detects Kaggle vs Colab** — automatically enabling multi-G
 
 | Preset ID | Model | Quant | Size | Context | Recommended GPU | Better for |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **`qwen4-35b-uncensored`** *(default)* | `AtomicChat/Qwen4-35B-A3B-Uncensored` | `AD-IQ2_XS` *(2 shards)* | ~24.2 GB | `32,768` | **Kaggle 2× T4 (30 GB)** | **Uncensored 35B MoE** (~3B active) — 32K ctx, `-np 4` (no queue stalls), `b=1024/256`, fast & refusal-removed |
+| **`qwen4-35b-uncensored`** *(default)* | `AtomicChat/Qwen4-35B-A3B-Uncensored` | `AD-IQ2_XS` *(2 shards)* | ~24.2 GB | `32,768 / slot` *(`-c 65536 -np 2`)* | **Kaggle 2× T4 (30 GB)** | **Uncensored 35B MoE** (~3B active) — 32K per slot × 2 parallel slots, fast & refusal-removed |
 | **`30b-q3ks`** | `Qwen3-Coder-30B-A3B-Instruct` | `Q3_K_S` | ~13.3 GB | `8,192` *(~500–650 lines)* | Colab 1× T4 / Kaggle | **Smartest coding & debugging** — 30B MoE (~3.3B active), best for single-file edits & complex logic |
 | **`deepseek-14b`** | `DeepSeek-R1-Distill-Qwen-14B` | `Q4_K_M` | ~9.0 GB | `16,384` *(~1,000+ lines)* | Colab 1× T4 / Kaggle | **Deep step-by-step reasoning** — `<think>` mode for math, algorithms, planning & hard logic |
 | **`8b-q4km`** | `Qwen3-8B` | `Q4_K_M` | ~5.0 GB | `32,768` *(~2,000+ lines)* | Colab 1× T4 / Kaggle | **Big files & long chats** — dense 8B with huge context window and extra VRAM headroom |
