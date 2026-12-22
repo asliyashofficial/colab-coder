@@ -166,6 +166,8 @@ By default, **Step 2** creates a free Cloudflare quick URL (`https://*.trycloudf
 2. Copy your **Authtoken** and claim your **1 free Static Domain** (e.g. `my-qwen.ngrok-free.app`).
 3. Paste both into **Step 3** (`NEW_NGROK_AUTHTOKEN` & `NEW_NGROK_DOMAIN`) and run **Step 3** once — saved straight to your Drive `config.json`.
 4. Re-run **Step 2**.
+
+> **Troubleshooting `ERR_NGROK_6024` / "rejected API key":** ngrok's free tier shows an HTML warning page unless requests include header **`ngrok-skip-browser-warning: true`**. If your client doesn't support custom headers, leave ngrok blank to use the free Cloudflare quick URL (`trycloudflare.com`) — zero warning page!
 </details>
 
 ---
